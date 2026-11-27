@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Human Newell</title>
+<meta name="description" content="Human Newell — software with a heartbeat.">
+<meta property="og:title" content="Human Newell">
+<meta property="og:description" content="Software with a heartbeat.">
+<meta property="og:image" content="assets/emerald.png">
+<link rel="icon" type="image/png" href="assets/emerald-mark.png">
+<style>
+  :root { color-scheme: dark; }
+  * { margin: 0; box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    background: #101014;
+    color: #F4F2ED;
+    font-family: ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 48px 24px;
+  }
+  main { text-align: center; max-width: 960px; }
+  .row {
+    display: flex;
+    gap: clamp(8px, 1.6vw, 18px);
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .row img {
+    width: clamp(72px, 11vw, 128px);
+    height: auto;
+    border-radius: 18%;
+    display: block;
+    transition: transform .25s ease;
+  }
+  .row a:hover img { transform: translateY(-6px) scale(1.04); }
+  h1 {
+    margin-top: 40px;
+    font-size: clamp(2.4rem, 6vw, 4.2rem);
+    font-weight: 800;
+    letter-spacing: .02em;
+  }
+  p.tag {
+    margin-top: 12px;
+    font-size: clamp(1rem, 2vw, 1.25rem);
+    color: #9a99a5;
+  }
+  a.org {
+    display: inline-block;
+    margin-top: 32px;
+    padding: 12px 28px;
+    border-radius: 9999px;
+    background: #F4F2ED;
+    color: #101014;
+    font-weight: 700;
+    text-decoration: none;
+    transition: transform .2s ease;
+  }
+  a.org:hover { transform: scale(1.03); }
+</style>
+</head>
+<body>
+<main>
+  <div class="row">
+    <a href="https://github.com/humannewell" aria-label="Human Newell on GitHub"><img src="assets/original.png" alt="Human Newell heart-eye mark, original colorway"></a>
+    <a href="https://github.com/humannewell" aria-label="Human Newell on GitHub"><img src="assets/ocean.png" alt="Human Newell heart-eye mark, ocean colorway"></a>
+    <a href="https://github.com/humannewell" aria-label="Human Newell on GitHub"><img src="assets/violet.png" alt="Human Newell heart-eye mark, violet colorway"></a>
+    <a href="https://github.com/humannewell" aria-label="Human Newell on GitHub"><img src="assets/emerald.png" alt="Human Newell heart-eye mark, emerald colorway"></a>
+    <a href="https://github.com/humannewell" aria-label="Human Newell on GitHub"><img src="assets/sunset.png" alt="Human Newell heart-eye mark, sunset colorway"></a>
+    <a href="https://github.com/humannewell" aria-label="Human Newell on GitHub"><img src="assets/bubblegum.png" alt="Human Newell heart-eye mark, bubblegum colorway"></a>
+    <a href="https://github.com/humannewell" aria-label="Human Newell on GitHub"><img src="assets/teal.png" alt="Human Newell heart-eye mark, teal colorway"></a>
+  </div>
+  <h1>Human Newell</h1>
+  <p class="tag">Software with a heartbeat.</p>
+  <a class="org" href="https://github.com/humannewell">github.com/humannewell</a>
+</main>
+</body>
+</html>
